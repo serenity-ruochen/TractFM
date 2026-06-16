@@ -1,0 +1,24 @@
+# Ignore all files by default
+*
+
+# Keep specific files
+!.gitignore
+!README.md
+
+# Keep specific dirs
+!datasets/
+!datasets/**
+!models/
+!models/**
+!scripts/
+!scripts/**
+!train_test/
+!train_test/**
+!utils/
+!utils/**
+
+
+# Ignore generated Python caches
+__pycache__/
+*.pyc
+train_test/bash/
